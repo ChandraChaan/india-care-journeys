@@ -546,7 +546,7 @@ const icons={
 const card=(icon,label,val,href)=>{const v=val?`<b>${esc(val)}</b>`:`<b class="na">Being set up</b>`;return href&&val?`<a class="cc" href="${esc(href)}" target="_blank" rel="noopener">${icon}<div><small>${label}</small>${v}</div></a>`:`<div class="cc">${icon}<div><small>${label}</small>${v}</div></div>`};
 const waNum=SITE.whatsapp.replace(/\D/g,'');
 const C=[];
-C.push(card(icons.wa,"WhatsApp",waNum?("+"+waNum):"",waNum?`https://wa.me/${waNum}`:""));
+C.push(card(icons.wa,"WhatsApp",waNum?(SITE.phone.replace(/\D/g,"")===waNum?SITE.phone:"+"+waNum):"",waNum?`https://wa.me/${waNum}`:""));
 if(SITE.phone)C.push(card(icons.ph,"Phone (India)",SITE.phone,"tel:"+SITE.phone.replace(/\s/g,'')));
 if(SITE.usPhone)C.push(card(icons.ph,"Phone (USA)",SITE.usPhone,"tel:"+SITE.usPhone.replace(/\s/g,'')));
 C.push(card(icons.em,"Email",SITE.email,SITE.email?"mailto:"+SITE.email:""));
