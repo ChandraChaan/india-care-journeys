@@ -1,12 +1,12 @@
-# Bengaluru Care Journeys
+# India Care Journeys
 
-Website for a medical tourism service that brings patients from the USA to Bengaluru, India, for **IVF, dental, orthopaedic and cardiology** treatment. **Made in India.**
+Website for a medical tourism service that brings patients from the USA to top hospitals across India for **IVF, dental, orthopaedic and cardiology** treatment. **Made in India.**
 
-**Live site:** https://chandrachaan.github.io/bengaluru-care-journeys/
+**Live site:** https://chandrachaan.github.io/india-care-journeys/
 
 ## What the site covers
 - The 4 treatments, with typical length of stay in India
-- US vs Bengaluru price comparison (indicative ranges)
+- US vs India price comparison (indicative ranges)
 - How it works: Discover → Prepare → Arrive & treat → Recover & return → Aftercare
 - Live family updates (milestone timeline)
 - Care for parents in India, booked from the US
@@ -19,12 +19,12 @@ Open `index.html`, find the `SITE` block near the top of the `<script>`, and fil
 
 ```js
 const SITE = {
-  brand:    "Bengaluru Care Journeys",
+  brand:    "India Care Journeys",
   whatsapp: "91XXXXXXXXXX",        // digits only, with country code
   phone:    "+91 XXXXX XXXXX",
   usPhone:  "",                    // optional
   email:    "care@yourdomain.com",
-  office:   "Bengaluru, Karnataka, India",
+  office:   "Based in Bengaluru · hospitals across India",
   hours:    "Every day · we reply within 48 hours"
 };
 ```
