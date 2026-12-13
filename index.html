@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bengaluru Care Journeys · Treatment in India, made easy</title>
+<meta name="description" content="IVF, dental, orthopaedic and cardiology treatment in Bengaluru for a fraction of the US price. Video consult before you fly, one fixed package, a personal coordinator and live updates for your family. Made in India.">
+<meta property="og:title" content="Bengaluru Care Journeys · Treatment in India, made easy">
+<meta property="og:description" content="IVF, dental, orthopaedic and cardiology care in Bengaluru, with a personal coordinator and live family updates. Made in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c5c6c'/%3E%3Cpath d='M16 25s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z' fill='%23fff'/%3E%3Ccircle cx='16' cy='15' r='2.4' fill='%23f2a23a'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;
+--teal:#0c5c6c;--teal2:#0f7183;--deep:#08323b;--pale:#e8f3f5;--line:#d3e3e7;
+--ink:#10232a;--mute:#4b6168;--bg:#ffffff;--sun:#f2a23a;--sunD:#c7741a;--saffron:#ff9933;--green:#138808;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;margin-bottom:12px}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.pri{background:var(--sun);color:#2a1600}
+.btn.pri:hover{background:#f7b354}
+.btn.sec{border-color:#ffffff88;color:#fff}
+.btn.sec:hover{background:#ffffff1a}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px Outfit,sans-serif;color:var(--deep);flex:none}
+.logo svg{width:34px;height:34px}
+.menu{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.menu a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px;color:var(--ink)}
+.menu a:hover{background:var(--pale)}
+header .btn{min-height:42px;padding:8px 18px;font-size:15px;flex:none}
+@media(max-width:900px){.menu{display:none}header .btn{margin-left:auto}}
+@media(max-width:420px){.logo span{font-size:16px}header .btn{padding:8px 14px}}
+/* made in india badge */
+.mii{display:inline-flex;align-items:center;gap:10px;background:#ffffff14;border:1px solid #ffffff40;border-radius:999px;padding:6px 14px 6px 8px;font:600 14px Inter,sans-serif;color:#fff}
+.flag{width:30px;height:20px;border-radius:3px;overflow:hidden;flex:none;box-shadow:0 0 0 1px #0002}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--deep),var(--teal) 70%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero h1{margin:18px 0 16px}
+.hero h1 em{font-style:normal;color:#ffd59a}
+.hero p{color:#d6ecf0;font-size:18px;max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:#cfe7ec}
+.facts b{color:#fff;font:700 22px Outfit,sans-serif;display:block}
+.art{width:100%;height:auto;display:block}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:560px;margin:0 auto}}
+/* promise strip */
+.strip{background:var(--pale);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding-block:22px}
+.strip div{font-size:14.5px;color:var(--mute)}
+.strip b{display:block;color:var(--ink);font:600 16px Outfit,sans-serif;margin-bottom:2px}
+@media(max-width:900px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* treatments */
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:1000px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+.tc{border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;background:var(--card)}
+.tc svg{width:56px;height:56px;margin-bottom:12px}
+.tc p{color:var(--mute);font-size:15px;margin:8px 0 14px}
+.tc ul{margin:0 0 16px;padding-left:18px;font-size:15px}
+.tc li{margin-bottom:4px}
+.tc .stay{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;font-size:14.5px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.tc .stay span{color:var(--mute)}
+.tc a{margin-top:14px;font-weight:600;color:var(--teal);text-decoration:none}
+.tc a:hover{text-decoration:underline}
+/* savings */
+.save{background:var(--deep);color:#fff}
+.save .lead{color:#cfe7ec}
+.bars{display:grid;gap:18px;margin-top:28px;max-width:920px}
+.br .lbl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:600;margin-bottom:6px}
+.br .lbl span{font-weight:500;color:#a9cdd5}
+.bar{height:16px;border-radius:8px;background:#ffffff14;margin-bottom:5px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px}
+.bar.us i{background:#8fb3bb}.bar.in i{background:var(--sun)}
+.key{display:flex;gap:18px;font-size:14px;color:#a9cdd5;margin-top:6px}
+.key s{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;text-decoration:none;vertical-align:0}
+.fine{font-size:13.5px;color:#a9cdd5;margin-top:18px;max-width:80ch}
+/* how */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:32px;counter-reset:p}
+.pz{position:relative;padding:0 16px 0 0}
+.pz .dot{width:48px;height:48px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 20px Outfit,sans-serif;position:relative;z-index:1}
+.pz::before{content:"";position:absolute;left:48px;right:0;top:23px;height:2px;background:var(--line)}
+.pz:last-child::before{display:none}
+.pz h3{margin:16px 0 8px}
+.pz ul{margin:0;padding-left:18px;font-size:15px;color:var(--mute)}
+.pz li{margin-bottom:5px}
+@media(max-width:960px){.phases{grid-template-columns:minmax(0,1fr);gap:22px}.pz{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px;padding:0}.pz::before{left:23px;top:48px;bottom:-22px;right:auto;width:2px;height:auto}.pz h3{margin:10px 0 4px}.pz ul{grid-column:2}}
+/* family */
+.fam{background:var(--pale)}
+.fam .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:center}
+@media(max-width:860px){.fam .wrap{grid-template-columns:minmax(0,1fr)}}
+.ticks{list-style:none;padding:0;margin:18px 0 0}
+.ticks li{padding-left:30px;position:relative;margin-bottom:10px}
+.ticks li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/18px no-repeat}
+.phone{width:min(330px,100%);margin:0 auto;background:#10232a;border-radius:40px;padding:12px;box-shadow:0 30px 60px -20px #0c5c6c66}
+.screen{background:#fff;border-radius:30px;overflow:hidden}
+.sbar{background:var(--teal);color:#fff;padding:22px 20px 16px}
+.sbar small{display:block;color:#bfe0e6;font-size:13px}
+.sbar b{font:600 19px Outfit,sans-serif}
+.tl{padding:16px 20px 22px;list-style:none;margin:0}
+.tl li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;align-items:start;padding:8px 0;font-size:14.5px;position:relative}
+.tl li::before{content:"";grid-row:1;width:14px;height:14px;border-radius:50%;margin-top:4px;background:var(--teal);box-shadow:0 0 0 3px #0c5c6c22}
+.tl li.now::before{background:var(--sun);box-shadow:0 0 0 5px #f2a23a44}
+.tl li.next{color:#8aa0a6}.tl li.next::before{background:#d3e3e7;box-shadow:none}
+.tl time{font-size:12.5px;color:#8aa0a6}
+.tl .msg{grid-column:2/4;background:var(--pale);border-radius:12px;padding:8px 10px;font-size:13.5px;color:var(--ink)}
+/* parents */
+.par .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.par .wrap{grid-template-columns:minmax(0,1fr)}}
+.chain{display:grid;gap:10px}
+.chain div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;background:var(--pale);border-radius:14px;padding:12px 14px;font-weight:500}
+.chain span{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center;font:700 16px Outfit,sans-serif}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:900px){.pk{grid-template-columns:minmax(0,1fr)}}
+.pc{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+.pc.hl{border:2px solid var(--teal);position:relative}
+.pc.hl::after{content:"Recommended";position:absolute;top:-13px;left:22px;background:var(--teal);color:#fff;font:600 13px Inter,sans-serif;padding:3px 10px;border-radius:999px}
+.pc p{color:var(--mute);font-size:15px;margin:6px 0 14px}
+.pc ul{list-style:none;padding:0;margin:0}
+.pc li{padding:7px 0 7px 26px;border-top:1px solid var(--line);font-size:15px;position:relative}
+.pc li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.inc{margin-top:22px;color:var(--mute);font-size:15px}
+/* trust */
+.trust{background:var(--pale)}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:900px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tg{grid-template-columns:minmax(0,1fr)}}
+.tgc{background:#fff;border-radius:16px;padding:20px}
+.tgc p{color:var(--mute);font-size:15px;margin:8px 0 0}
+/* faq */
+.faq{max-width:860px;margin-top:24px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font:600 18px Outfit,sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font:400 26px Inter,sans-serif;color:var(--teal)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding-bottom:18px;margin:0;max-width:72ch}
+/* contact */
+.contact{background:linear-gradient(180deg,var(--teal),var(--deep));color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+@media(max-width:900px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact .lead{color:#cfe7ec}
+.cards{display:grid;gap:12px;margin-top:24px}
+.cc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;background:#ffffff12;border:1px solid #ffffff26;border-radius:16px;padding:14px 16px;text-decoration:none;color:#fff}
+a.cc:hover{background:#ffffff1f}
+.cc svg{width:44px;height:44px}
+.cc small{display:block;color:#a9cdd5;font-size:13px}
+.cc b{font-weight:600;overflow-wrap:anywhere}
+.cc .na{color:#cfe7ec;font-weight:500;font-style:italic}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,32px)}
+form h3{margin-bottom:4px}
+form .sub{color:var(--mute);font-size:15px;margin-bottom:18px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.fg{grid-template-columns:minmax(0,1fr)}}
+.fg .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1px solid #b9cfd5;border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);margin:14px 0 18px}
+.consent input{width:22px;min-height:22px;height:22px;margin-top:1px;flex:none;accent-color:var(--teal)}
+form .btn{width:100%;background:var(--teal);color:#fff}
+form .btn:hover{background:var(--teal2)}
+.ok{display:none;margin-top:14px;background:var(--pale);border-radius:12px;padding:12px 14px;font-size:15px}
+.ok.show{display:block}
+.err{color:#b3261e;font-size:14px;margin-top:10px;min-height:1em}
+/* footer */
+footer{background:#061f25;color:#a9cdd5;font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:28px;padding-block:44px}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer .logo{color:#fff}
+footer h4{color:#fff;font:600 16px Outfit,sans-serif;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:6px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.legal{border-top:1px solid #ffffff1a}
+.legal .wrap{display:block;padding-block:18px;font-size:13px}
+.stick{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -6px #0006}
+.stick svg{width:30px;height:30px}
+.stick[hidden]{display:none}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Home">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0c5c6c"/><path d="M17 27s-9-5.5-9-12a4.6 4.6 0 0 1 9-1.3A4.6 4.6 0 0 1 26 15c0 6.5-9 12-9 12z" fill="#fff"/><circle cx="17" cy="16" r="2.6" fill="#f2a23a"/></svg>
+      <span data-brand>Bengaluru Care Journeys</span>
+    </a>
+    <nav class="menu" aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#how">How it works</a>
+      <a href="#family">For families</a>
+      <a href="#packages">Packages</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn pri" href="#contact">Free case review</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="mii"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" fill="#ff9933"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".8"/><circle cx="15" cy="10" r=".6" fill="#000080"/></svg>Made in India</span>
+      <h1>World-class treatment in Bengaluru, for <em>a fraction</em> of the US price.</h1>
+      <p>IVF, dental, orthopaedic and cardiology care at premium Bengaluru hospitals. Meet your doctor on video before you fly. One fixed package covers everything, a personal coordinator is with you every day, and your family follows each step live from home.</p>
+      <div class="cta">
+        <a class="btn pri" href="#contact">Get a free case review</a>
+        <a class="btn sec" href="#how">See how it works</a>
+      </div>
+      <div class="facts">
+        <div><b>4</b>specialities</div>
+        <div><b>48 hrs</b>case review</div>
+        <div><b>1</b>fixed package price</div>
+        <div><b>24/7</b>coordinator</div>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 560 470" role="img" aria-label="Illustration: a plane flies over the sea from the USA to a hospital among Bengaluru's rain trees at sunset">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f7183"/><stop offset="1" stop-color="#f7c27a"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8c9b"/><stop offset="1" stop-color="#0c5c6c"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe9ee"/><stop offset="1" stop-color="#8ec3cd"/></linearGradient>
+        <clipPath id="frame"><rect x="10" y="10" width="540" height="450" rx="28"/></clipPath>
+      </defs>
+      <g clip-path="url(#frame)">
+        <rect x="10" y="10" width="540" height="450" fill="url(#sky)"/>
+        <circle cx="420" cy="250" r="70" fill="#ffd98f" opacity=".9"/>
+        <circle cx="420" cy="250" r="110" fill="#ffd98f" opacity=".18"/>
+        <!-- far hills -->
+        <path d="M10 300 C90 270 160 285 230 275 S380 262 450 280 S530 270 550 275 V470 H10Z" fill="#6fa9b0" opacity=".55"/>
+        <!-- sea strip -->
+        <path d="M10 318 C120 308 200 322 300 314 S470 306 550 316 V470 H10Z" fill="url(#sea)"/>
+        <!-- flight path -->
+        <path d="M40 120 C 160 40, 330 40, 400 170" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".9"/>
+        <g transform="translate(250,64) rotate(10)">
+          <path d="M-34 0 L28 0 C38 0 41 7 35 10 L-34 10 Z" fill="#fff"/>
+          <path d="M-6 5 L-24 -22 L-11 -22 L14 5 Z" fill="#fff"/>
+          <path d="M-6 8 L-18 29 L-8 29 L10 8 Z" fill="#d8edf1"/>
+          <path d="M-34 2 L-42 -12 L-33 -12 L-24 2 Z" fill="#fff"/>
+          <rect x="-24" y="3" width="44" height="2.4" rx="1.2" fill="#0c5c6c" opacity=".35"/>
+        </g>
+        <g font-family="Outfit,sans-serif" font-weight="700" fill="#fff">
+          <text x="30" y="150" font-size="20">USA</text>
+          <text x="412" y="158" font-size="20">Bengaluru</text>
+        </g>
+        <!-- ground -->
+        <path d="M10 352 C140 340 260 356 380 346 S520 342 550 348 V470 H10Z" fill="#0b4e5c"/>
+        <!-- hospital -->
+        <g transform="translate(250,190)">
+          <path d="M0 175 L0 70 L120 70 L120 175Z" fill="#f4f8f9"/>
+          <path d="M120 70 L150 84 L150 175 L120 175Z" fill="#c9dde2"/>
+          <path d="M0 70 L120 70 L150 84 L30 84Z" fill="#ffffff"/>
+          <g fill="url(#glass)">
+            <rect x="12" y="96" width="22" height="16" rx="2"/><rect x="42" y="96" width="22" height="16" rx="2"/><rect x="86" y="96" width="22" height="16" rx="2"/>
+            <rect x="12" y="122" width="22" height="16" rx="2"/><rect x="42" y="122" width="22" height="16" rx="2"/><rect x="86" y="122" width="22" height="16" rx="2"/>
+          </g>
+          <rect x="44" y="146" width="34" height="29" rx="3" fill="#0c5c6c"/>
+          <rect x="48" y="150" width="12" height="25" fill="#2a8c9b"/>
+          <rect x="62" y="150" width="12" height="25" fill="#2a8c9b"/>
+          <circle cx="60" cy="38" r="26" fill="#fff"/>
+          <path d="M54 22h12v10h10v12H66v10H54V44H44V32h10z" fill="#e0453a"/>
+          <rect x="58" y="62" width="4" height="10" fill="#fff"/>
+        </g>
+        <!-- rain trees (Garden City) -->
+        <g>
+          <rect x="88" y="300" width="9" height="70" rx="3" fill="#5b3b25"/>
+          <ellipse cx="92" cy="300" rx="70" ry="36" fill="#2f7d4a"/>
+          <ellipse cx="74" cy="292" rx="42" ry="22" fill="#3f9a5c"/>
+          <ellipse cx="96" cy="312" rx="62" ry="16" fill="#25663c"/>
+          <rect x="470" y="318" width="8" height="56" rx="3" fill="#5b3b25"/>
+          <ellipse cx="474" cy="318" rx="56" ry="28" fill="#2f7d4a"/>
+          <ellipse cx="462" cy="311" rx="32" ry="16" fill="#3f9a5c"/>
+        </g>
+        <!-- car arriving -->
+        <g transform="translate(150,388)">
+          <ellipse cx="44" cy="30" rx="48" ry="5" fill="#062c34" opacity=".5"/>
+          <path d="M0 22 L6 8 C9 2 14 0 20 0 L62 0 C70 0 76 4 80 10 L88 22 Z" fill="#f2a23a"/>
+          <path d="M18 4 L38 4 L38 14 L10 14Z M44 4 L62 4 C68 4 72 8 75 14 L44 14Z" fill="#cfe9ee"/>
+          <rect x="0" y="20" width="88" height="8" rx="3" fill="#c7741a"/>
+          <circle cx="20" cy="28" r="7" fill="#10232a"/><circle cx="20" cy="28" r="3" fill="#8aa0a6"/>
+          <circle cx="68" cy="28" r="7" fill="#10232a"/><circle cx="68" cy="28" r="3" fill="#8aa0a6"/>
+        </g>
+        <!-- update bubble -->
+        <g transform="translate(36,380)">
+          <rect width="190" height="58" rx="14" fill="#fff"/>
+          <circle cx="24" cy="29" r="11" fill="#0c5c6c"/>
+          <path d="M19 29l3.5 3.5L29 25" fill="none" stroke="#fff" stroke-width="2.4"/>
+          <text x="44" y="25" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#10232a">Landed in Bengaluru</text>
+          <text x="44" y="43" font-family="Inter,sans-serif" font-size="12" fill="#4b6168">Family notified · 6:40 am</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="strip" aria-label="Our promises">
+  <div class="wrap">
+    <div><b>Video consult first</b>Meet your doctor before you book a flight</div>
+    <div><b>One fixed price</b>No surprise bills in India</div>
+    <div><b>Personal coordinator</b>Airport to airport, every day</div>
+    <div><b>Live family updates</b>Your family sees every step</div>
+    <div><b>Aftercare at home</b>Follow-ups with the same doctor</div>
+  </div>
+</section>
+
+<section class="band" id="treatments">
+  <div class="wrap">
+    <h2>Four specialities. Done properly.</h2>
+    <p class="lead">We focus on four treatments so every patient gets the right hospital, the right doctor and a plan that fits the length of their stay.</p>
+    <div class="tgrid" id="tgrid"></div>
+  </div>
+</section>
+
+<section class="band save" id="costs">
+  <div class="wrap">
+    <h2>Same quality of care. A very different bill.</h2>
+    <p class="lead">Typical procedure prices in US dollars. Dental work and IVF are rarely covered by US insurance, so the saving goes straight back into your pocket.</p>
+    <div class="bars" id="bars"></div>
+    <div class="key"><span><s style="background:#8fb3bb"></s>United States</span><span><s style="background:var(--sun)"></s>Bengaluru</span></div>
+    <p class="fine">Indicative ranges from public price surveys, for the procedure only. They vary by hospital and by case. Your fixed package price comes after your free case review.</p>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>From first message to safely home</h2>
+    <p class="lead">Five simple stages. You always know what happens next, and so does your family.</p>
+    <div class="phases" id="phases"></div>
+  </div>
+</section>
+
+<section class="band fam" id="family">
+  <div class="wrap">
+    <div>
+      <h2>Your family follows every step, from anywhere</h2>
+      <p class="lead">Invite your family when you book. When you land in India, their timeline starts. Your coordinator posts each milestone with a short note, so nobody back home is left waiting by the phone.</p>
+      <ul class="ticks">
+        <li>“Landed”, “At hotel”, “Surgery done”, “Cleared to fly”: updates as they happen</li>
+        <li>A daily note from your coordinator on how you're doing</li>
+        <li>Live car location during airport and hospital transfers</li>
+        <li>A video call with you once you're awake after treatment</li>
+      </ul>
+    </div>
+    <div class="phone" role="img" aria-label="Phone screen showing a family's live timeline during a knee replacement">
+      <div class="screen">
+        <div class="sbar"><small>Following: Mom's knee replacement</small><b>Day 3 in Bengaluru</b></div>
+        <ul class="tl">
+          <li><span>Landed in Bengaluru</span><time>Mon 6:40</time></li>
+          <li><span>Checked in at hotel</span><time>Mon 8:15</time></li>
+          <li><span>Tests done, doctor met</span><time>Tue 2:30</time></li>
+          <li><span>Surgery started</span><time>Wed 9:00</time></li>
+          <li class="now"><span>Surgery done</span><time>Wed 11:20</time><div class="msg">Went smoothly. She's resting and will call you this evening. Physio starts tomorrow.</div></li>
+          <li class="next"><span>Physio day 1</span><time>Thu</time></li>
+          <li class="next"><span>Cleared to fly</span><time>—</time></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band par" id="parents">
+  <div class="wrap">
+    <div>
+      <h2>Parents in India? We'll take care of them for you.</h2>
+      <p class="lead">Living in the US while a parent needs treatment back home? Book and pay from the US. We pick them up from home, stay with them at the hospital, and keep you updated every day, exactly like our US patients.</p>
+      <a class="btn pri" href="#contact" style="margin-top:8px">Arrange care for a parent</a>
+    </div>
+    <div class="chain" id="chain"></div>
+  </div>
+</section>
+
+<section class="band" id="packages" style="background:#fbfdfd">
+  <div class="wrap">
+    <h2>One package. Everything included.</h2>
+    <p class="lead">Choose the comfort level you want. Your treatment is the same in every package; what changes is where you stay and the extras.</p>
+    <div class="pk" id="pk"></div>
+    <p class="inc">Every package includes: case review, video consult with your doctor, treatment at a partner hospital, airport and hospital transfers, a personal coordinator, daily family updates, help with your medical visa, and follow-ups after you're home. Flights are not included.</p>
+  </div>
+</section>
+
+<section class="band trust" id="trust">
+  <div class="wrap">
+    <h2>Questions every patient asks us first</h2>
+    <div class="tg" id="tg"></div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="mii"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" fill="#ff9933"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".8"/><circle cx="15" cy="10" r=".6" fill="#000080"/></svg>Made in India</span>
+      <h2 style="margin-top:18px">Talk to us</h2>
+      <p class="lead">Send your reports for a free case review. We'll tell you within 48 hours whether we can help, which doctor fits, and roughly what it costs.</p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <form id="enq" novalidate>
+      <h3>Free case review</h3>
+      <p class="sub">No cost, no commitment. Your details go only to our team.</p>
+      <div class="fg">
+        <div><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 …"></div>
+        <div><label for="f-country">You live in</label><select id="f-country" name="country"><option>United States</option><option>India</option><option>Canada</option><option>United Kingdom</option><option>Other</option></select></div>
+        <div><label for="f-treat">Treatment</label><select id="f-treat" name="treatment"><option>IVF</option><option>Dental</option><option>Orthopaedic</option><option>Cardiology</option><option>Not sure yet</option></select></div>
+        <div><label for="f-for">Who is it for?</label><select id="f-for" name="for"><option>Myself</option><option>My parent in India</option><option>Another family member</option></select></div>
+        <div class="full"><label for="f-msg">Tell us briefly about the condition</label><textarea id="f-msg" name="message" placeholder="Diagnosis, what your doctor recommended, when you'd like to travel…"></textarea></div>
+      </div>
+      <label class="consent"><input type="checkbox" id="f-ok" required> I agree that my details and any reports I send can be shared with partner doctors for my case review.</label>
+      <button class="btn" type="submit">Send for free review</button>
+      <div class="err" id="f-err" role="alert"></div>
+      <div class="ok" id="f-done" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0c5c6c"/><path d="M17 27s-9-5.5-9-12a4.6 4.6 0 0 1 9-1.3A4.6 4.6 0 0 1 26 15c0 6.5-9 12-9 12z" fill="#fff"/><circle cx="17" cy="16" r="2.6" fill="#f2a23a"/></svg><span data-brand>Bengaluru Care Journeys</span></a>
+      <p style="margin-top:12px;max-width:44ch">Treatment in Bengaluru for patients from the USA and for NRI families' parents in India. Proudly made in India.</p>
+    </div>
+    <div><h4>Treatments</h4><ul><li><a href="#treatments">IVF</a></li><li><a href="#treatments">Dental</a></li><li><a href="#treatments">Orthopaedic</a></li><li><a href="#treatments">Cardiology</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#how">How it works</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="wrap">We are a medical travel facilitator, not a hospital. All medical advice and treatment come from the treating doctors at our partner hospitals. Prices shown are indicative; your fixed package price is confirmed after your case review. © <span id="yr"></span> <span data-brand>Bengaluru Care Journeys</span>. Made in India.</div></div>
+</footer>
+
+<a class="stick" id="wa" href="#contact" aria-label="Chat on WhatsApp" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.1-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+{
+/* ============================================================
+   CONTACT SETTINGS — edit these values, everything updates.
+   Leave a value as "" to hide that contact option.
+   whatsapp: digits only, with country code (e.g. 919876543210)
+   ============================================================ */
+const SITE = {
+  brand:    "Bengaluru Care Journeys",
+  whatsapp: "",            // e.g. "91XXXXXXXXXX"
+  phone:    "",            // e.g. "+91 XXXXX XXXXX"
+  usPhone:  "",            // optional US number, e.g. "+1 XXX XXX XXXX"
+  email:    "",            // e.g. "care@yourdomain.com"
+  office:   "Bengaluru, Karnataka, India",
+  hours:    "Every day · we reply within 48 hours (India and US time zones)"
+};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.querySelectorAll('[data-brand]').forEach(e=>e.textContent=SITE.brand);
+$('yr').textContent=new Date().getFullYear();
+
+const I={
+ ivf:'<circle cx="28" cy="28" r="26" fill="#e8f3f5"/><circle cx="28" cy="28" r="14" fill="none" stroke="#0c5c6c" stroke-width="3"/><circle cx="28" cy="28" r="5" fill="#f2a23a"/><circle cx="38" cy="18" r="3" fill="#0c5c6c"/>',
+ dental:'<circle cx="28" cy="28" r="26" fill="#e8f3f5"/><path d="M17 17c4-3.5 8-1.5 11 0 3-1.5 7-3.5 11 0 3.5 3.5 1.2 10 0 14.5l-2.2 9.5c-.8 3.2-4.2 3.2-4.6 0l-2-7.5c-.4-2.2-2.4-2.2-2.8 0l-2 7.5c-.4 3.2-3.8 3.2-4.6 0L17 31.5c-1.2-4.5-3.5-11 0-14.5z" fill="#fff" stroke="#0c5c6c" stroke-width="2.6"/>',
+ ortho:'<circle cx="28" cy="28" r="26" fill="#e8f3f5"/><path d="M20 14a4.5 4.5 0 1 0-3.5 6.5l19 19a4.5 4.5 0 1 0 6.5-3.5 4.5 4.5 0 1 0-3.5-6.5L20 10.5a4.5 4.5 0 0 0 0 3.5z" fill="#fff" stroke="#0c5c6c" stroke-width="2.6"/>',
+ cardio:'<circle cx="28" cy="28" r="26" fill="#e8f3f5"/><path d="M28 41s-13-7.5-13-17a6.5 6.5 0 0 1 13-2.2A6.5 6.5 0 0 1 41 24c0 9.5-13 17-13 17z" fill="#fff" stroke="#0c5c6c" stroke-width="2.6"/><path d="M16 28h7l2.2-4.5 3.3 8.5 2.2-4h9.3" fill="none" stroke="#f2a23a" stroke-width="2.6"/>'
+};
+const T=[
+ {k:"ivf",n:"IVF & fertility",d:"Caring fertility specialists and modern IVF labs.",l:["Fertility assessment","IVF and ICSI cycles","Embryo transfer"],s:"3–4 weeks per cycle"},
+ {k:"dental",n:"Dental",d:"Restore your smile in days, not months of appointments.",l:["Dental implants","Crowns and bridges","Root canals and full-mouth work"],s:"5–10 days"},
+ {k:"ortho",n:"Orthopaedic",d:"Get moving again, with physio included before you fly.",l:["Knee replacement","Hip replacement","Spine and joint surgery"],s:"2–3 weeks"},
+ {k:"cardio",n:"Cardiology",d:"Experienced heart teams at premium hospitals.",l:["Bypass surgery","Angioplasty and stents","Valve repair"],s:"3–4 weeks"}
+];
+$('tgrid').innerHTML=T.map(t=>`<article class="tc"><svg viewBox="0 0 56 56" aria-hidden="true">${I[t.k]}</svg><h3>${t.n}</h3><p>${t.d}</p><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="stay"><span>Typical stay in India</span><b>${t.s}</b></div><a href="#contact" data-t="${t.n}">Ask about ${t.n.split(' ')[0]} →</a></article>`).join('');
+
+const B=[["Heart bypass surgery","about $70,000+","about $5,000–8,000",100,9],["Knee replacement","about $35,000–50,000","about $5,000–7,000",60,9],["IVF, one cycle","about $15,000–25,000","about $2,500–4,000",28,5],["Dental implant, one tooth","about $3,000–5,000","about $600–1,000",6,1.3]];
+$('bars').innerHTML=B.map(b=>`<div class="br"><div class="lbl">${b[0]}<span>US ${b[1]} · Bengaluru ${b[2]}</span></div><div class="bar us"><i style="width:${b[3]}%"></i></div><div class="bar in"><i style="width:${b[4]}%"></i></div></div>`).join('');
+
+const P=[
+ ["Discover",["Tell us what you need","Upload your reports securely","Free case review in 48 hours"]],
+ ["Prepare",["Video consult with your doctor","Fixed package price in writing","Visa letter and travel checklist"]],
+ ["Arrive & treat",["Airport pickup and hotel","Tests and in-person consult","Treatment, with your coordinator there"]],
+ ["Recover & return",["Recovery stay and physio","Fit-to-fly clearance","English medical records, airport drop"]],
+ ["Aftercare",["Video follow-ups from home","Records for your US doctor","Helpline for any concern"]]
+];
+$('phases').innerHTML=P.map((p,i)=>`<div class="pz"><div class="dot">${i+1}</div><h3>${p[0]}</h3><ul>${p[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const CH=["You book and pay from the US","We review reports and choose the hospital","Driver picks your parent up from home","Coordinator stays with them at the hospital","You get updates every day","Safely home, with follow-ups booked"];
+$('chain').innerHTML=CH.map((c,i)=>`<div><span>${i+1}</span>${c}</div>`).join('');
+
+const PK=[
+ {n:"Standard",d:"Everything you need, comfortably.",l:["Clean, well-rated hotel near the hospital","Shared airport transfers","Coordinator visits every day"]},
+ {n:"Comfort",hl:1,d:"The best balance of comfort and cost.",l:["Upscale hotel or serviced apartment","Private car for all transfers","Coordinator with you on key days","Stay for one companion"]},
+ {n:"Premium",d:"Five-star, every detail handled.",l:["Five-star hotel or suite","Private car and driver on call","Dedicated coordinator all day","Companion stay and a translator","Light sightseeing once your doctor allows it"]}
+];
+$('pk').innerHTML=PK.map(p=>`<div class="pc${p.hl?' hl':''}"><h3>${p.n}</h3><p>${p.d}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn pri" style="margin-top:18px;width:100%" href="#contact">Get a ${p.n} quote</a></div>`).join('');
+
+const TG=[
+ ["Is the hospital safe?","We work with premium partner hospitals in Bengaluru. Every quote names the hospital and its accreditation, so you can check it yourself."],
+ ["Is the doctor right for me?","You see the doctor's qualifications and experience, then meet them on a video call before you decide anything."],
+ ["Will the price change?","Your package price is fixed in writing. If anything changes in India, nothing happens without your approval first."],
+ ["What if something goes wrong?","Your coordinator is reachable 24/7, the hospital has an emergency plan for you, and we help you arrange travel and medical insurance."],
+ ["Who will be with me?","One named coordinator from the moment you land until you board your flight home. You'll know their name and face before you travel."],
+ ["What happens after I fly home?","Video follow-ups with the same doctor, full records in English for your US doctor, and a helpline for any concern."]
+];
+$('tg').innerHTML=TG.map(t=>`<div class="tgc"><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
+
+const FQ=[
+ ["How much will I save?","It depends on the treatment and the hospital, but patients often pay a small fraction of typical US prices. Your free case review comes with a fixed package price."],
+ ["Do I need a visa?","Yes. US citizens usually travel on India's e-Medical visa, and a companion on the e-Medical attendant visa. We get the hospital's invitation letter and walk you through the online application."],
+ ["How long will I stay in India?","Roughly 5–10 days for dental, 2–3 weeks for orthopaedic, 3–4 weeks for IVF or heart surgery. Your doctor confirms the exact time in your plan."],
+ ["Can a family member come with me?","Yes, and we recommend it for surgery. Comfort and Premium packages include a companion's stay."],
+ ["How do I pay?","A booking deposit online to confirm your dates, and the balance before treatment. Your package lists exactly what's included, and any unused amount is settled at discharge."],
+ ["Is IVF available for patients from abroad?","IVF in India follows the ART (Regulation) Act 2021. We confirm your eligibility with the partner clinic during the case review. We do not arrange surrogacy."],
+ ["What about language?","Doctors and hospital staff at our partner hospitals speak English, and your coordinator does too. A translator can be added if you need one."],
+ ["Is my medical information private?","Your reports are shared only with the doctors reviewing your case, with your consent, and are never used for anything else."]
+];
+$('faqs').innerHTML=FQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+/* contact cards */
+const ic=(p)=>`<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#ffffff1f"/>${p}</svg>`;
+const icons={
+ wa:ic('<path fill="#25d366" d="M22 11a11 11 0 0 0-9.5 16.6L11 33l5.6-1.5A11 11 0 1 0 22 11z"/><path fill="#fff" d="M27 25c-.3-.2-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.8 1-.3.1-.6 0a7.4 7.4 0 0 1-3.6-3.2c-.3-.5.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.9-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.3 5.3 5.3 0 0 0 1.1 2.8 12.2 12.2 0 0 0 4.7 4.1c1.7.8 2.4.8 3.2.7a2.8 2.8 0 0 0 1.9-1.3 2.3 2.3 0 0 0 .1-1.3c0-.2-.3-.3-.6-.4z"/>'),
+ ph:ic('<path fill="#fff" d="M16.5 13h3l1.6 4.4-2 1.5a10.6 10.6 0 0 0 6 6l1.5-2 4.4 1.6v3a2 2 0 0 1-2.2 2A15.6 15.6 0 0 1 14.5 15.2a2 2 0 0 1 2-2.2z"/>'),
+ em:ic('<rect x="12" y="15" width="20" height="14" rx="2.5" fill="#fff"/><path d="M12.5 16l9.5 7 9.5-7" fill="none" stroke="#0c5c6c" stroke-width="1.8"/>'),
+ pin:ic('<path fill="#fff" d="M22 11a7.5 7.5 0 0 0-7.5 7.5C14.5 24 22 33 22 33s7.5-9 7.5-14.5A7.5 7.5 0 0 0 22 11z"/><circle cx="22" cy="18.5" r="2.8" fill="#0c5c6c"/>'),
+ clk:ic('<circle cx="22" cy="22" r="10" fill="#fff"/><path d="M22 16v6.5l4 2.5" fill="none" stroke="#0c5c6c" stroke-width="2"/>')
+};
+const card=(icon,label,val,href)=>{const v=val?`<b>${esc(val)}</b>`:`<b class="na">Being set up</b>`;return href&&val?`<a class="cc" href="${esc(href)}" target="_blank" rel="noopener">${icon}<div><small>${label}</small>${v}</div></a>`:`<div class="cc">${icon}<div><small>${label}</small>${v}</div></div>`};
+const waNum=SITE.whatsapp.replace(/\D/g,'');
+const C=[];
+C.push(card(icons.wa,"WhatsApp",waNum?("+"+waNum):"",waNum?`https://wa.me/${waNum}`:""));
+if(SITE.phone)C.push(card(icons.ph,"Phone (India)",SITE.phone,"tel:"+SITE.phone.replace(/\s/g,'')));
+if(SITE.usPhone)C.push(card(icons.ph,"Phone (USA)",SITE.usPhone,"tel:"+SITE.usPhone.replace(/\s/g,'')));
+C.push(card(icons.em,"Email",SITE.email,SITE.email?"mailto:"+SITE.email:""));
+C.push(card(icons.pin,"Office",SITE.office,""));
+C.push(card(icons.clk,"Hours",SITE.hours,""));
+$('cards').innerHTML=C.join('');
+if(waNum){const w=$('wa');w.href=`https://wa.me/${waNum}`;w.target="_blank";w.rel="noopener";w.hidden=false}
+
+/* treatment links preselect the form */
+document.querySelectorAll('[data-t]').forEach(a=>a.addEventListener('click',()=>{const v=a.dataset.t.split(' ')[0];const s=$('f-treat');[...s.options].forEach(o=>{if(o.text.startsWith(v))s.value=o.text})}));
+
+/* enquiry form: sends via WhatsApp or email (no server needed) */
+$('enq').addEventListener('submit',e=>{
+  e.preventDefault();
+  const err=$('f-err'),done=$('f-done');err.textContent='';done.classList.remove('show');
+  const name=$('f-name').value.trim(),email=$('f-email').value.trim();
+  if(!name){err.textContent='Please enter your name.';$('f-name').focus();return}
+  if(!/^\S+@\S+\.\S+$/.test(email)){err.textContent='Please enter a valid email.';$('f-email').focus();return}
+  if(!$('f-ok').checked){err.textContent='Please tick the consent box so doctors can review your case.';return}
+  const msg=`Free case review request
+Name: ${name}
+Email: ${email}
+Phone: ${$('f-phone').value.trim()||'-'}
+Lives in: ${$('f-country').value}
+Treatment: ${$('f-treat').value}
+For: ${$('f-for').value}
+Details: ${$('f-msg').value.trim()||'-'}`;
+  let url='';
+  if(waNum)url=`https://wa.me/${waNum}?text=${encodeURIComponent(msg)}`;
+  else if(SITE.email)url=`mailto:${SITE.email}?subject=${encodeURIComponent('Free case review: '+$('f-treat').value)}&body=${encodeURIComponent(msg)}`;
+  if(url){
+    const a=document.createElement('a');a.href=url;if(waNum){a.target='_blank';a.rel='noopener'}document.body.appendChild(a);a.click();a.remove();
+    done.textContent=waNum?'Opening WhatsApp with your details. Press send there and we\'ll reply within 48 hours.':'Opening your email app with your details. Press send there and we\'ll reply within 48 hours.';
+  }else{
+    done.textContent='Thank you. Our contact line is being set up, so please check back shortly to send your request.';
+  }
+  done.classList.add('show');
+});
+}
+</script>
+</body>
+</html>
